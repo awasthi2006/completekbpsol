@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Facebook Login</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 360px;
+    }
+
+    .login-box h2 {
+      color: #1877f2;
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 100%;
+      padding: 14px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    .login-box input[type="submit"] {
+      width: 100%;
+      background-color: #1877f2;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 6px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .login-box a {
+      display: block;
+      text-align: center;
+      margin-top: 12px;
+      color: #1877f2;
+      text-decoration: none;
+    }
+
+    .login-box .divider {
+      border-top: 1px solid #ccc;
+      margin: 20px 0;
+    }
+
+    .login-box .create-account {
+      background-color: #42b72a;
+      color: white;
+      padding: 12px;
+      text-align: center;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      display: block;
+    }
+
+    .login-box .create-account:hover {
+      background-color: #398829;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="login-box">
+      <h2>facebook</h2>
+      <form>
+        <input type="text" placeholder="Email or Phone" required>
+        <input type="password" placeholder="Password" required>
+        <input type="submit" value="Log In">
+        <a href="#">Forgotten password?</a>
+        <div class="divider"></div>
+        <a href="#" class="create-account">Create New Account</a>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

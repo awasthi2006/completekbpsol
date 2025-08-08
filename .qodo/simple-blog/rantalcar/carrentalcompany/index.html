@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpeedyDrive - Car Rental</title>
+  <link rel="stylesheet" href="https://unpkg.com/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #007aff;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .swiper {
+      width: 100%;
+      padding: 2rem 0;
+    }
+
+    .swiper-slide {
+      background: #eee;
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .compare-table, .compare-table th, .compare-table td {
+      border: 1px solid #ccc;
+      border-collapse: collapse;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .compare-table {
+      margin: 2rem auto;
+      width: 80%;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>SpeedyDrive</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#compare">Compare</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <h3>Honda City</h3>
+        <p>Starting at ₹225/day</p>
+      </div>
+      <div class="swiper-slide">
+        <h3>Maruti Ertiga</h3>
+        <p>Starting at ₹455/day</p>
+      </div>
+      <div class="swiper-slide">
+        <h3>Hyundai Creta</h3>
+        <p>Starting at ₹625/day</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <h2 style="text-align: center">Compare Cars</h2>
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Mileage</th>
+          <th>Seats</th>
+          <th>AC</th>
+          <th>Price/Day</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Honda City</td>
+          <td>18 kmpl</td>
+          <td>5</td>
+          <td>Yes</td>
+          <td>₹225</td>
+        </tr>
+        <tr>
+          <td>Maruti Ertiga</td>
+          <td>17 kmpl</td>
+          <td>7</td>
+          <td>Yes</td>
+          <td>₹455</td>
+        </tr>
+        <tr>
+          <td>Hyundai Creta</td>
+          <td>16.8 kmpl</td>
+          <td>5</td>
+          <td>Yes</td>
+          <td>₹625</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SpeedyDrive Car Rental. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper(".swiper", {
+      effect: "coverflow",
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: "auto",
+      coverflowEffect: {
+        rotate: 0,
+        stretch: -50,
+        depth: 200,
+        modifier: 1,
+        slideShadows: false
+      },
+      loop: true
+    });
+  </script>
+</body>
+
+</html>
